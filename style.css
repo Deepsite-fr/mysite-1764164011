@@ -1,0 +1,77 @@
+/* Custom styles for LuxeBalcon */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Text selection */
+::selection {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+/* Form input focus effects */
+input:focus, textarea:focus {
+    outline: none;
+}
+
+/* Smooth transitions for all interactive elements */
+a, button {
+    transition: all 0.3s ease;
+}
+
+/* Image placeholder styling */
+.bg-gray-900 {
+    position: relative;
+}
+
+.bg-gray-900::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 48%, rgba(255,255,255,0.03) 50%, transparent 52%);
+    background-size: 10px 10px;
+}
+
+/* Navigation active state */
+nav a[href*="contact.html"]:not(.active) {
+    position: relative;
+}
+
+/* Custom border animations */
+.border-gradient {
+    border-image: linear-gradient(45deg, #fff, transparent) 1;
+}

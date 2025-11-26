@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeBalcon - Élégance Minimaliste</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-black text-white font-light">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-2xl tracking-widest">LUXEBALCON</a>
+                <div class="space-x-8">
+                    <a href="index.html" class="hover:text-gray-300 transition-colors">Accueil</a>
+                    <a href="contact.html" class="hover:text-gray-300 transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-black via-black/90 to-black"></div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h1 class="text-6xl md:text-8xl font-light tracking-tight mb-8">ÉLÉGANCE<br>MINIMALISTE</h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-12 max-w-2xl mx-auto">
+                Redéfinir l'art de vivre avec des balcons d'exception
+            </p>
+            <a href="contact.html" class="inline-block border border-white px-12 py-4 hover:bg-white hover:text-black transition-all duration-500">
+                DÉCOUVRIR
+            </a>
+        </div>
+    </section>
+
+    <!-- Section 1: Concept -->
+    <section class="py-24 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-gray-500 text-sm tracking-widest">CONCEPT</span>
+                    <h2 class="text-4xl md:text-5xl font-light mt-4 mb-8">Philosophie d'Excellence</h2>
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        Chaque balcon est conçu comme une œuvre d'art, alliant esthétique pure 
+                        et fonctionnalité exceptionnelle. Notre approche minimaliste met en valeur 
+                        l'essentiel dans une harmonie parfaite.
+                    </p>
+                </div>
+                <div class="bg-gray-900 h-96 flex items-center justify-center">
+                    <i data-feather="maximize" class="w-24 h-24 text-gray-600"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Matériaux -->
+    <section class="py-24 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1 bg-gray-900 h-96 flex items-center justify-center">
+                    <i data-feather="box" class="w-24 h-24 text-gray-600"></i>
+                </div>
+                <div class="order-1 md:order-2">
+                    <span class="text-gray-500 text-sm tracking-widest">MATÉRIAUX</span>
+                    <h2 class="text-4xl md:text-5xl font-light mt-4 mb-8">Sélection Exclusive</h2>
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        Nous utilisons uniquement des matériaux nobles et durables, soigneusement 
+                        sélectionnés pour leur qualité exceptionnelle et leur beauté intemporelle. 
+                        Chaque détail est pensé pour l'éternité.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Design -->
+    <section class="py-24 border-t border-b border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-gray-500 text-sm tracking-widest">DESIGN</span>
+                    <h2 class="text-4xl md:text-5xl font-light mt-4 mb-8">Architecture Pure</h2>
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        Notre design épuré transcende les tendances éphémères. 
+                        Des lignes nettes, des proportions parfaites et une attention 
+                        méticuleuse aux détails caractérisent chaque création.
+                    </p>
+                </div>
+                <div class="bg-gray-900 h-96 flex items-center justify-center">
+                    <i data-feather="layout" class="w-24 h-24 text-gray-600"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-center text-gray-500 text-sm">
+        <div class="container mx-auto px-6">
+            <p>LUXEBALCON © 2024. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>

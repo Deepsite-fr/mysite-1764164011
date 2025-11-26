@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - LuxeBalcon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-black text-white font-light">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-2xl tracking-widest">LUXEBALCON</a>
+                <div class="space-x-8">
+                    <a href="index.html" class="hover:text-gray-300 transition-colors">Accueil</a>
+                    <a href="contact.html" class="hover:text-gray-300 transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="min-h-screen flex items-center justify-center pt-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-6xl md:text-7xl font-light tracking-tight mb-8">CONTACT</h1>
+                <p class="text-xl text-gray-300 mb-16">
+                    Discutons de votre projet d'exception
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-24 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto">
+                <form class="space-y-8">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <label class="block text-gray-400 text-sm mb-2">PRÉNOM</label>
+                            <input type="text" class="w-full bg-transparent border-b border-gray-600 py-3 focus:border-white focus:outline-none transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-gray-400 text-sm mb-2">NOM</label>
+                            <input type="text" class="w-full bg-transparent border-b border-gray-600 py-3 focus:border-white focus:outline-none transition-colors">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 text-sm mb-2">EMAIL</label>
+                        <input type="email" class="w-full bg-transparent border-b border-gray-600 py-3 focus:border-white focus:outline-none transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 text-sm mb-2">MESSAGE</label>
+                        <textarea rows="6" class="w-full bg-transparent border-b border-gray-600 py-3 focus:border-white focus:outline-none transition-colors resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="border border-white px-12 py-4 hover:bg-white hover:text-black transition-all duration-500 w-full md:w-auto">
+                        ENVOYER
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="py-24 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12 text-center">
+                <div>
+                    <i data-feather="mail" class="w-8 h-8 mx-auto mb-4 text-gray-400"></i>
+                    <h3 class="text-lg mb-2">EMAIL</h3>
+                    <p class="text-gray-400">contact@luxebalcon.com</p>
+                </div>
+                <div>
+                    <i data-feather="phone" class="w-8 h-8 mx-auto mb-4 text-gray-400"></i>
+                    <h3 class="text-lg mb-2">TÉLÉPHONE</h3>
+                    <p class="text-gray-400">+33 1 23 45 67 89</p>
+                </div>
+                <div>
+                    <i data-feather="map-pin" class="w-8 h-8 mx-auto mb-4 text-gray-400"></i>
+                    <h3 class="text-lg mb-2">ADRESSE</h3>
+                    <p class="text-gray-400">75008 Paris, France</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section class="py-24 border-t border-b border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="max-w-md mx-auto text-center">
+                <h2 class="text-3xl font-light mb-8">HORAIRES</h2>
+                <div class="space-y-4 text-gray-400">
+                    <div class="flex justify-between">
+                        <span>Lundi - Vendredi</span>
+                        <span>9h - 18h</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Samedi</span>
+                        <span>10h - 16h</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Dimanche</span>
+                        <span>Fermé</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-center text-gray-500 text-sm">
+        <div class="container mx-auto px-6">
+            <p>LUXEBALCON © 2024. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
